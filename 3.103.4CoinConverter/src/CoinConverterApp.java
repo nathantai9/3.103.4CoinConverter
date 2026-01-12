@@ -24,7 +24,6 @@ public class CoinConverterApp {
     int pennies = cents;
     String result = convertCoins(amount, dollars, quarters, dimes, nickels, pennies);
     System.out.println(result);
-    scanner.close()
     // TODO Complete the main method using Scanner to collect keyboard input
     // TODO use the convertCoins method to perform the calculation
 
